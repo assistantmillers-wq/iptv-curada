@@ -1,0 +1,38 @@
+2026-12-17 | canais: 205
+ausente: Brasil | Notícias / CNN Brasil
+ausente: Brasil | Notícias / GloboNews
+ausente: Brasil | Notícias / Jovem Pan News
+ausente: Brasil | Esportes / ESPN 2
+ausente: Brasil | Esportes / SporTV
+ausente: Brasil | Esportes / SporTV 2
+ausente: Brasil | Esportes / SporTV 3
+ausente: Brasil | Esportes / Premiere
+ausente: Brasil | Esportes / Combate
+ausente: Brasil | Filmes e Séries / Telecine Premium
+ausente: Brasil | Filmes e Séries / Telecine Action
+ausente: Brasil | Filmes e Séries / GNT
+ausente: Brasil | Filmes e Séries / Globoplay Novelas
+ausente: Brasil | Infantil / Gloob
+ausente: USA | News / Fox News Channel
+ausente: USA | News / MS NOW
+ausente: USA | Sports / ESPN
+ausente: USA | Sports / ESPN 2
+ausente: USA | Sports / Fox Sports 1
+ausente: USA | Sports / beIN Sports USA
+ausente: USA | Sports / Golf Channel
+ausente: USA | Entertainment / USA Network
+ausente: USA | Entertainment / FX
+ausente: USA | Entertainment / AMC
+ausente: USA | Documentary e Kids / Disney Channel
+ausente: Mundo | Argentina / TN Todo Noticias
+geo ignorado: Mundo | Espanha / La 1
+geo ignorado: Mundo | Espanha / TVE Internacional Europe
+geo ignorado: Mundo | Itália / Rai 1
+geo ignorado: Mundo | Itália / Canale 5
+geo ignorado: Mundo | Itália / Sportitalia
+geo ignorado: Mundo | Alemanha / Das Erste
+geo ignorado: Mundo | Alemanha / ZDF
+geo ignorado: Mundo | Inglaterra / BBC One London HD
+geo ignorado: Mundo | Inglaterra / BBC Two
+geo ignorado: Mundo | Inglaterra / GB News
+geo ignorado: Mundo | Inglaterra / CNBC UK

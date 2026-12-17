@@ -1,0 +1,412 @@
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml.gz"
+# atualizado 2026-12-17 | fontes: famelack.com (MIT), iptv-org, Pluto TV
+#EXTINF:-1 group-title="Brasil | Abertos",Globo SP
+https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Abertos",SBT
+https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Abertos",Record
+https://streaming.sattvgo.com.br/RECORD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Abertos",Band
+https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Abertos",TV Cultura
+https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
+#EXTINF:-1 group-title="Brasil | Abertos",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 group-title="Brasil | Abertos",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Notícias",Record News
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+#EXTINF:-1 group-title="Brasil | Notícias",BandNews
+https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Notícias",SBT News
+https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+#EXTINF:-1 group-title="Brasil | Esportes",ESPN Brasil
+https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Esportes",ESPN 3 Brasil
+https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Esportes",ESPN 4 Brasil
+https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Esportes",BandSports
+https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Esportes",ge Fast
+https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Esportes",Red Bull TV
+https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Esportes",TNT Brasil [geo]
+https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO
+https://streaming.sattvgo.com.br/HBO/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO 2
+https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO Family
+https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO Pop
+https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO Signature
+https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO+
+https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO Mundi
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",Cinemax
+https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",TNT Séries
+https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",TNT Novelas
+https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",Warner Channel
+https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",Space
+https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",TCM
+https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",AXN
+https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",Sony Channel
+https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",A&E
+https://streaming.sattvgo.com.br/AE_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Filmes e Séries",Comedy Central
+https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Documentários",Discovery Channel
+https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Documentários",Discovery World [geo]
+https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Documentários",Discovery Science
+https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Documentários",Discovery Turbo
+https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Documentários",History
+https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Documentários",Animal Planet
+https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Documentários",Investigation Discovery
+https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Documentários",TLC
+https://streaming.sattvgo.com.br/TLC_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Documentários",HGTV
+https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Infantil",Cartoon Network [geo]
+https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Infantil",Cartoonito
+https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Infantil",Discovery Kids [geo]
+https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Infantil",Nickelodeon
+https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Infantil",TV Rá-Tim-Bum
+https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8
+#EXTINF:-1 group-title="Brasil | Infantil",Tooncast
+https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8
+#EXTINF:-1 group-title="USA | Local (Orlando e NY)",ABC 9 Orlando [geo]
+https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wftvbreakingnews-vizious/playlist.m3u8
+#EXTINF:-1 group-title="USA | Local (Orlando e NY)",FOX 35 Orlando
+https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8
+#EXTINF:-1 group-title="USA | Local (Orlando e NY)",NBC 4 New York
+https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a&ads.xumo_ifaType=&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY
+#EXTINF:-1 group-title="USA | Local (Orlando e NY)",FOX 13 Tampa
+https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8
+#EXTINF:-1 group-title="USA | Local (Orlando e NY)",Telemundo Florida
+https://amg00884-nbcuniversal-nbctelemundoflorida-xumo-atn0m.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="USA | Local (Orlando e NY)",PBS [geo]
+https://pbs.lls.cdn.pbs.org/est/index.m3u8
+#EXTINF:-1 group-title="USA | News",CNN [geo]
+https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 group-title="USA | News",CNN Headlines [geo]
+https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
+#EXTINF:-1 group-title="USA | News",ABC News Live [geo]
+https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
+#EXTINF:-1 group-title="USA | News",CBS News 24/7
+https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
+#EXTINF:-1 group-title="USA | News",NBC News NOW [geo]
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+#EXTINF:-1 group-title="USA | News",CBS News Miami
+https://lineup.cbsivideo.com/playout/8796731e-7ce7-4bcf-bb04-41ef5a969c62/master.m3u8
+#EXTINF:-1 group-title="USA | News",LiveNOW from FOX [geo]
+https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 group-title="USA | News",Bloomberg TV
+https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
+#EXTINF:-1 group-title="USA | News",Newsmax
+https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
+#EXTINF:-1 group-title="USA | News",CNN International
+https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
+#EXTINF:-1 group-title="USA | News",FOX Weather [geo]
+https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 group-title="USA | News",The Weather Channel
+https://a-cdn.klowdtv.com/live2/theweatherchannel_720p/playlist.m3u8
+#EXTINF:-1 group-title="USA | News",AccuWeather NOW [geo]
+https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="USA | Sports",NFL Channel [geo]
+https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
+#EXTINF:-1 group-title="USA | Sports",NBA TV [geo]
+https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="USA | Sports",MLB [geo]
+https://pb-2y9ox4r1fy550.akamaized.net/playlist.m3u8
+#EXTINF:-1 group-title="USA | Sports",FOX Sports [geo]
+https://amg02855-foxsports-amg02855c1-xumo-us-1755.playouts.now.amagi.tv/Fox-Sports-AmazonNews/playlist.m3u8
+#EXTINF:-1 group-title="USA | Sports",CBS Sports HQ [geo]
+https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
+#EXTINF:-1 group-title="USA | Sports",CBS Sports Golazo
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 group-title="USA | Sports",NBC Sports NOW
+https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
+#EXTINF:-1 group-title="USA | Sports",Tennis Channel
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 group-title="USA | Sports",GolfPass
+https://d2icntm6fhxrry.cloudfront.net/master.m3u8
+#EXTINF:-1 group-title="USA | Sports",Fubo Sports
+https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fubo_sports_network_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="USA | Sports",ESPN8 The Ocho
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+#EXTINF:-1 group-title="USA | Sports",Yahoo Sports
+https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8
+#EXTINF:-1 group-title="USA | Sports",SportsGrid
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="USA | Sports",Women's Sports Network
+https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",TNT [geo]
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",TBS [geo]
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",Hallmark Movies & More [geo]
+https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",ION [geo]
+https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",Court TV [geo]
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",Comet
+https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",Charge!
+https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",Lifetime Movies
+https://d1s7megtamek6r.cloudfront.net/Lifetime_Love_and_Drama.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",Universal Action
+https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",Bravo Vault
+https://xumo-xumoent-vc-114-x0p7i.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 group-title="USA | Entertainment",NBC Comedy Vault
+https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 group-title="USA | Documentary e Kids",Discovery Family
+https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
+#EXTINF:-1 group-title="USA | Documentary e Kids",PBS Nature [geo]
+https://amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="USA | Documentary e Kids",Modern Marvels [geo]
+https://pb-m89wlp8flmjzf.akamaized.net/v1/aenetworks_modernmarvels_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="USA | Documentary e Kids",Xtreme Outdoor
+https://dxagbr7yc4m1d.cloudfront.net/v1/aenetworks_skills_thrills_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="USA | Documentary e Kids",PBS Kids
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 group-title="USA | Documentary e Kids",Cartoon Network [geo]
+https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
+#EXTINF:-1 group-title="Mundo | Argentina",Telefe
+https://cdnbarinas.tvzamora.com/telefe/index.m3u8
+#EXTINF:-1 group-title="Mundo | Argentina",El Trece
+https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
+#EXTINF:-1 group-title="Mundo | Argentina",TyC Sports
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Argentina",24/7 Noticias
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+#EXTINF:-1 group-title="Mundo | Argentina",Canal 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 group-title="Mundo | Espanha",24 Horas
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Espanha",Telemadrid
+https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
+#EXTINF:-1 group-title="Mundo | Espanha",Trece
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Espanha",Real Madrid TV
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1 group-title="Mundo | México",Las Estrellas
+https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | México",Azteca Internacional
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+#EXTINF:-1 group-title="Mundo | México",Imagen TV
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+#EXTINF:-1 group-title="Mundo | México",ADN 40
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:-1 group-title="Mundo | México",Canal Once
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | México",TeleFormula
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
+#EXTINF:-1 group-title="Mundo | Itália",Rai Italia
+https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.m3u8
+#EXTINF:-1 group-title="Mundo | Itália",Rai 2
+https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+#EXTINF:-1 group-title="Mundo | Itália",Rai News 24
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1 group-title="Mundo | Itália",LA7
+https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
+#EXTINF:-1 group-title="Mundo | Itália",Rete 4
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | França",TF1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | França",France 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | França",M6
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | França",France 24
+https://freem3u.xyz/api/live/play.m3u8?vid=10007
+#EXTINF:-1 group-title="Mundo | França",France 24 English
+https://amg00106-amg00106c1-samsung-nz-4151.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | França",BFM TV
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | França",Franceinfo
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | França",L'Equipe
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+#EXTINF:-1 group-title="Mundo | Alemanha",RTL
+https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Alemanha",ProSieben
+https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Alemanha",n-tv
+https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Alemanha",WELT
+https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Alemanha",tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 group-title="Mundo | Alemanha",DW English
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Alemanha",Sport1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Inglaterra",Channel 4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Inglaterra",BBC News
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Inglaterra",MUTV
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+#EXTINF:-1 group-title="Mundo | Japão",NHK World-Japan
+https://cdn.pishow.tv/ott/live/455/master.m3u8
+#EXTINF:-1 group-title="Mundo | Japão",NHK World Premium
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 group-title="Mundo | Japão",Weathernews
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG_1785430162956.png" group-title="Pluto BR | Filmes",Cine Sucessos
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f120e94a5714d00074576a1/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f120e94a5714d00074576a1&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoPNG.png" group-title="Pluto BR | Filmes",Filmes Ação
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f120f41b7d403000783a6d6/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f120f41b7d403000783a6d6&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" group-title="Pluto BR | Filmes",Cine Comédia
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f12101f0b12f00007844c7c/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f12101f0b12f00007844c7c&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png" group-title="Pluto BR | Filmes",Cine Drama
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f1210d14ae1f80007bafb1d/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f1210d14ae1f80007bafb1d&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png" group-title="Pluto BR | Filmes",Cine Romance
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f171f988ab9780007fa95ea/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f171f988ab9780007fa95ea&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" group-title="Pluto BR | Filmes",Cine Terror
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f12111c9e6c2c00078ef3bb/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f12111c9e6c2c00078ef3bb&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png" group-title="Pluto BR | Filmes",Cine Crime
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6479ff764f5ba5000878dfe2/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6479ff764f5ba5000878dfe2&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/colorLogoPNG_1732044719987.png" group-title="Pluto BR | Filmes",Filmes Nacionais
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f5a545d0dbf7f0007c09408/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f5a545d0dbf7f0007c09408&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1788969213886.png" group-title="Pluto BR | Filmes",Cine Família
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f171f032cd22e0007f17f3d/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f171f032cd22e0007f17f3d&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6a5520365badf45d3088b8d8/colorLogoPNG_1786111209357.png" group-title="Pluto BR | Filmes",Cine Trapalhões
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a5520365badf45d3088b8d8/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6a5520365badf45d3088b8d8&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png" group-title="Pluto BR | Filmes",Cine Clássicos
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5fa1612a669ba0000702017b/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5fa1612a669ba0000702017b&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG_1785430486083.png" group-title="Pluto BR | Séries e Novelas",Novelas
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f512365abe1f50007d3ff56/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f512365abe1f50007d3ff56&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" group-title="Pluto BR | Séries e Novelas",NCIS
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/63eb9fdda995710008991c54/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=63eb9fdda995710008991c54&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/678aa104680721c77c506746/colorLogoPNG.png" group-title="Pluto BR | Séries e Novelas",The Walking Dead by AMC
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/678aa104680721c77c506746/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=678aa104680721c77c506746&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6adb6eaf42f9ce5973b8945f/colorLogoPNG_1793742356421.png" group-title="Pluto BR | Séries e Novelas",Todo Mundo Odeia o Chris
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6adb6eaf42f9ce5973b8945f/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6adb6eaf42f9ce5973b8945f&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/681110afc188aa63faa147e0/colorLogoPNG_1749226372857.png" group-title="Pluto BR | Séries e Novelas",MasterChef Brasil Profissionais
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/681110afc188aa63faa147e0/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=681110afc188aa63faa147e0&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoPNG.png" group-title="Pluto BR | Séries e Novelas",Séries Criminais
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6474ab5cdc7a760008745008/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6474ab5cdc7a760008745008&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoPNG_1793741702264.png" group-title="Pluto BR | Esportes",Esportes
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32d2db0af67400077f29c4/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f32d2db0af67400077f29c4&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/69a20556814d27f4ae630a92/colorLogoPNG_1793732505762.png" group-title="Pluto BR | Esportes",UFC
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/69a20556814d27f4ae630a92/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=69a20556814d27f4ae630a92&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/66997e8d3a4ad20008e50be9/colorLogoPNG_1749841306387.png" group-title="Pluto BR | Esportes",FIFA+
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66997e8d3a4ad20008e50be9/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=66997e8d3a4ad20008e50be9&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f997e44949bc70007a6941e/colorLogoPNG_1786485992908.png" group-title="Pluto BR | Infantil",Turma da Mônica
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f997e44949bc70007a6941e/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f997e44949bc70007a6941e&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62d969fd8451a30007f0fd94/colorLogoPNG.png" group-title="Pluto BR | Infantil",Cocoricó
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/62d969fd8451a30007f0fd94/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=62d969fd8451a30007f0fd94&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG_1797373259073.png" group-title="Pluto BR | Infantil",Bob Esponja Calça Quadrada
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/62545c0b002f4b0007688b61/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=62545c0b002f4b0007688b61&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6495c7ad115d060008bf6df0/colorLogoPNG.png" group-title="Pluto BR | Infantil",PAW Patrol Patrulha Canina
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6495c7ad115d060008bf6df0/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6495c7ad115d060008bf6df0&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=BR&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/673247127d5da5000817b4d6/colorLogoPNG_1732662634386.png" group-title="Pluto USA | Movies",Trending Now
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/673247127d5da5000817b4d6/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=673247127d5da5000817b4d6&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6aa043fe0c9f5239c2c508c2/colorLogoPNG_1790615745625.png" group-title="Pluto USA | Movies",Recent Releases
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6aa043fe0c9f5239c2c508c2/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6aa043fe0c9f5239c2c508c2&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/561d7d484dc7c8770484914a/colorLogoPNG.png" group-title="Pluto USA | Movies",Action
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/561d7d484dc7c8770484914a/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=561d7d484dc7c8770484914a&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5a4d3a00ad95e4718ae8d8db/colorLogoPNG_1731836724642.png" group-title="Pluto USA | Movies",Comedy
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5a4d3a00ad95e4718ae8d8db/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5a4d3a00ad95e4718ae8d8db&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5b4e92e4694c027be6ecece1/colorLogoPNG.png" group-title="Pluto USA | Movies",Drama
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b4e92e4694c027be6ecece1/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5b4e92e4694c027be6ecece1&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5b4e69e08291147bd04a9fd7/colorLogoPNG.png" group-title="Pluto USA | Movies",Thrillers
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b4e69e08291147bd04a9fd7/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5b4e69e08291147bd04a9fd7&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/569546031a619b8f07ce6e25/colorLogoPNG.png" group-title="Pluto USA | Movies",Horror
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/569546031a619b8f07ce6e25/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=569546031a619b8f07ce6e25&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5cb0cae7a461406ffe3f5213/colorLogoPNG.png" group-title="Pluto USA | Movies",Paramount Movie Channel
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cb0cae7a461406ffe3f5213/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5cb0cae7a461406ffe3f5213&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/645e7828e1979c00087b75b4/colorLogoPNG.png" group-title="Pluto USA | Movies",MovieSphere by Lionsgate
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/645e7828e1979c00087b75b4/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=645e7828e1979c00087b75b4&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f4d86f519358a00072b978e/colorLogoPNG.png" group-title="Pluto USA | Movies",90s Throwback
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d86f519358a00072b978e/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f4d86f519358a00072b978e&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ca525b650be2571e3943c63/colorLogoPNG.png" group-title="Pluto USA | Movies",80s Rewind
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca525b650be2571e3943c63/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5ca525b650be2571e3943c63&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5b4e94282d4ec87bdcbb87cd/colorLogoPNG.png" group-title="Pluto USA | Movies",Westerns
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b4e94282d4ec87bdcbb87cd/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5b4e94282d4ec87bdcbb87cd&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5db0ad56edc89300090d2ebb/colorLogoPNG.png" group-title="Pluto USA | Movies",Kids Movie Club
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5db0ad56edc89300090d2ebb/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5db0ad56edc89300090d2ebb&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5efbd29e4aa26700076c0d06/colorLogoPNG.png" group-title="Pluto USA | Series",CSI
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5efbd29e4aa26700076c0d06/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5efbd29e4aa26700076c0d06&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/65653817c917a5000844bc30/colorLogoPNG.png" group-title="Pluto USA | Series",Criminal Minds
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/65653817c917a5000844bc30/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=65653817c917a5000844bc30&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68758038552299d2b08162e3/colorLogoPNG_1754039420438.png" group-title="Pluto USA | Series",Law & Order
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/68758038552299d2b08162e3/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=68758038552299d2b08162e3&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61b3b8c645b45d0007a9bb8d/colorLogoPNG_1731834396573.png" group-title="Pluto USA | Series",Blue Bloods
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61b3b8c645b45d0007a9bb8d/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=61b3b8c645b45d0007a9bb8d&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62fa8176b9884200074ef5ae/colorLogoPNG.png" group-title="Pluto USA | Series",The Walking Dead Universe
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/62fa8176b9884200074ef5ae/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=62fa8176b9884200074ef5ae&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f7274806621ff00072651ff/colorLogoPNG.png" group-title="Pluto USA | Series",Narcos
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f7274806621ff00072651ff/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f7274806621ff00072651ff&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/695c32e61ca20bb8ca802eb9/colorLogoPNG_1768440087394.png" group-title="Pluto USA | Series",Star Trek: The Next Generation
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/695c32e61ca20bb8ca802eb9/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=695c32e61ca20bb8ca802eb9&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6a28827ef4a627f3b07df1ea/colorLogoPNG_1781731467139.png" group-title="Pluto USA | Series",Cheers
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a28827ef4a627f3b07df1ea/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6a28827ef4a627f3b07df1ea&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/66ba495ffe11e5000881f049/colorLogoPNG_1782142982491.png" group-title="Pluto USA | Series",Frasier
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66ba495ffe11e5000881f049/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=66ba495ffe11e5000881f049&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5b4e99f4423e067bd6df6903/colorLogoPNG.png" group-title="Pluto USA | Series",Gordon Ramsay's Hell's Kitchen
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b4e99f4423e067bd6df6903/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5b4e99f4423e067bd6df6903&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f21e7b24744c60007c1f6fc/colorLogoPNG.png" group-title="Pluto USA | Series",Survivor
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f21e7b24744c60007c1f6fc/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5f21e7b24744c60007c1f6fc&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/636adc255bcf470007d6e0e2/colorLogoPNG.png" group-title="Pluto USA | Series",Top Gear
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/636adc255bcf470007d6e0e2/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=636adc255bcf470007d6e0e2&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5bb1af6a268cae539bcedb0a/colorLogoPNG.png" group-title="Pluto USA | Series",Forensic Files
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5bb1af6a268cae539bcedb0a/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5bb1af6a268cae539bcedb0a&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/643f035d5a0cd50008361534/colorLogoPNG.png" group-title="Pluto USA | Series",The Price Is Right
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/643f035d5a0cd50008361534/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=643f035d5a0cd50008361534&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/672e4d915534bb0008c50168/colorLogoPNG_1732662454856.png" group-title="Pluto USA | Series",Family Feud
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/672e4d915534bb0008c50168/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=672e4d915534bb0008c50168&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6aab1f18c349e6a78bb489ad/colorLogoPNG_1790808022808.png" group-title="Pluto USA | Series",Pawn Stars Plus by History
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6aab1f18c349e6a78bb489ad/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6aab1f18c349e6a78bb489ad&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/66e0b4866ad04d0008fff4d8/colorLogoPNG.png" group-title="Pluto USA | Series",MythBusters
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66e0b4866ad04d0008fff4d8/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=66e0b4866ad04d0008fff4d8&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ced7d5df64be98e07ed47b6/colorLogoPNG_1785344058498.png" group-title="Pluto USA | Sports",NFL Channel
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ced7d5df64be98e07ed47b6/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5ced7d5df64be98e07ed47b6&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6792c30abc03978b9b8bb832/colorLogoPNG_1793984084091.png" group-title="Pluto USA | Sports",The NBA Channel
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6792c30abc03978b9b8bb832/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6792c30abc03978b9b8bb832&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/677d9adfa9a51b0008497fa0/colorLogoPNG.png" group-title="Pluto USA | Sports",UFC
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/677d9adfa9a51b0008497fa0/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=677d9adfa9a51b0008497fa0&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/65ea8b928145cb0008509426/colorLogoPNG.png" group-title="Pluto USA | Sports",UEFA Champions League
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/65ea8b928145cb0008509426/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=65ea8b928145cb0008509426&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5de94dacb394a300099fa22a/colorLogoPNG.png" group-title="Pluto USA | Sports",PGA TOUR
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5de94dacb394a300099fa22a&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6a9741eb6d62a56d3b0df487/colorLogoPNG_1790612374502.png" group-title="Pluto USA | Sports",FLS: Free Live Sports
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a9741eb6d62a56d3b0df487/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6a9741eb6d62a56d3b0df487&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6334a574605f140007e233c4/colorLogoPNG.png" group-title="Pluto USA | Sports",PFL MMA
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6334a574605f140007e233c4/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6334a574605f140007e233c4&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ca6748a37b88b269472dad9/colorLogoPNG.png" group-title="Pluto USA | Kids",Nick Jr. Pluto TV
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca6748a37b88b269472dad9/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5ca6748a37b88b269472dad9&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ca673e0d0bd6c2689c94ce3/colorLogoPNG_1785344578988.png" group-title="Pluto USA | Kids",Nickelodeon Pluto TV
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca673e0d0bd6c2689c94ce3/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5ca673e0d0bd6c2689c94ce3&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6675c7868768aa0008d7f1c7/colorLogoPNG.png" group-title="Pluto USA | Kids",Pokémon
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6675c7868768aa0008d7f1c7/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=6675c7868768aa0008d7f1c7&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoPNG_1730733871298.png" group-title="Pluto USA | Kids",Peppa Pig
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d14fb6c84dd37df3b4290c5/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=1&deviceId=5d14fb6c84dd37df3b4290c5&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&app_name=&appName=web&marketingRegion=US&serverSideAds=false
