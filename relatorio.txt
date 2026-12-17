@@ -1,4 +1,4 @@
-2026-12-17 | canais: 205
+2026-12-17 | canais: 258
 ausente: Brasil | Notícias / CNN Brasil
 ausente: Brasil | Notícias / GloboNews
 ausente: Brasil | Notícias / Jovem Pan News
@@ -13,6 +13,10 @@ ausente: Brasil | Filmes e Séries / Telecine Action
 ausente: Brasil | Filmes e Séries / GNT
 ausente: Brasil | Filmes e Séries / Globoplay Novelas
 ausente: Brasil | Infantil / Gloob
+ausente: USA | Local Orlando / CBS 6 Orlando FL (WKMG)
+ausente: USA | Local Orlando / NBC 2 Orlando FL (WESH)
+ausente: USA | Local New York / ABC 7 New York (WABC)
+ausente: USA | Local New York / CBS 2 New York (WCBS)
 ausente: USA | News / Fox News Channel
 ausente: USA | News / MS NOW
 ausente: USA | Sports / ESPN

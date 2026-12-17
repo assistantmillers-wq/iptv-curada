@@ -59,7 +59,7 @@ for group, c, names in cfg["famelack"]:
         geo = x.get("isGeoBlocked")
         if geo and group.split(" | ")[0] in cfg["skip_geoblocked_groups"]:
             report.append(f"geo ignorado: {group} / {src}"); continue
-        e = entry(group, label + (" [geo]" if geo else ""), x["sources"]["streams"][0])
+        e = entry(group, label + (" [geo]" if geo and c != "us" else ""), x["sources"]["streams"][0])
         if e: out.append(e)
 
 pcache = {}

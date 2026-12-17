@@ -1,35 +1,497 @@
 {
  "famelack": [
-  ["Brasil | Abertos", "br", ["TV Globo Sao Paulo=Globo SP", "SBT Nacional=SBT", "Record", "Band", "TV Cultura", "TV Brasil", "Rede Minas"]],
-  ["Brasil | Notícias", "br", ["Record News", "BandNews", "SBT News", "CNN Brasil", "GloboNews", "Jovem Pan News"]],
-  ["Brasil | Esportes", "br", ["ESPN=ESPN Brasil", "ESPN 2=ESPN 2 Brasil", "ESPN 3=ESPN 3 Brasil", "ESPN 4=ESPN 4 Brasil", "Band Sports=BandSports", "SporTV", "SporTV 2", "SporTV 3", "Premiere", "Combate", "ge Fast", "Red Bull TV BR=Red Bull TV", "TNT Latin America Brazil=TNT Brasil"]],
-  ["Brasil | Filmes e Séries", "br", ["HBO", "HBO 2", "HBO Family", "HBO Pop", "HBO Signature", "HBO+", "HBO Mundi", "Cinemax", "Telecine Premium", "Telecine Action", "TNT Series Latin America Brazil=TNT Séries", "TNT Novelas Brazil=TNT Novelas", "Warner Channel Brazil=Warner Channel", "Space Brazil=Space", "TCM Latin America Brazil=TCM", "AXN", "Sony Channel", "A&E Latin America Brazil=A&E", "Comedy Central Brasil=Comedy Central", "GNT", "Globoplay Novelas"]],
-  ["Brasil | Documentários", "br", ["Discovery Channel Latin America Brazil=Discovery Channel", "Discovery World Brazil=Discovery World", "Discovery Science Latin America Brazil=Discovery Science", "Discovery Turbo Latin America Brazil=Discovery Turbo", "History", "Animal Planet", "Investigation Discovery", "TLC Latin America Brazil=TLC", "HGTV Latin America Brazil=HGTV"]],
-  ["Brasil | Infantil", "br", ["Cartoon Network Latin America Brazil=Cartoon Network", "Cartoonito Latin America Brazil=Cartoonito", "Discovery Kids Latin America Brazil=Discovery Kids", "Nickelodeon", "Gloob", "TV Ra Tim Bum=TV Rá-Tim-Bum", "Tooncast Brazil=Tooncast"]],
-  ["USA | Local (Orlando e NY)", "us", ["ABC 9 Orlando FL (WFTV)=ABC 9 Orlando", "FOX 35 Orlando FL (WOFL)=FOX 35 Orlando", "WNBC-DT1=NBC 4 New York", "FOX 13 Tampa Bay FL (WTVT)=FOX 13 Tampa", "Telemundo Noticias Florida=Telemundo Florida", "PBS National East=PBS"]],
-  ["USA | News", "us", ["CNN", "CNN Headlines", "Fox News Channel=Fox News", "MS NOW", "ABC News Live", "CBS News 24/7", "NBC News NOW", "CBS News Miami", "LiveNOW from FOX", "Bloomberg TV US=Bloomberg TV", "Newsmax TV=Newsmax", "CNN International North America=CNN International", "Fox Weather=FOX Weather", "The Weather Channel", "AccuWeather NOW"]],
-  ["USA | Sports", "us", ["ESPN", "ESPN 2", "Fox Sports 1=FS1", "NFL Channel", "NBA TV", "MLB", "FOX Sports", "CBS Sports HQ", "CBS Sports Golazo Network=CBS Sports Golazo", "NBC Sports NOW", "beIN Sports USA", "Tennis Channel", "Golf Channel", "GolfPass", "Fubo Sports Network=Fubo Sports", "ESPN8 The Ocho", "Yahoo! Sports Network=Yahoo Sports", "SportsGrid", "Women's Sports Network"]],
-  ["USA | Entertainment", "us", ["TNT East=TNT", "TBS East=TBS", "USA Network", "FX", "AMC", "Hallmark Movies & More", "ION", "Court TV", "Comet", "Charge!", "Lifetime Movies Love & Drama=Lifetime Movies", "Universal Action", "Bravo Vault", "NBC Comedy Vault"]],
-  ["USA | Documentary e Kids", "us", ["Discovery Family", "PBS Nature", "Modern Marvels Presented by History=Modern Marvels", "Xtreme Outdoor Presented by HISTORY=Xtreme Outdoor", "PBS Kids", "Cartoon Network East=Cartoon Network", "Disney Channel"]],
-  ["Mundo | Argentina", "ar", ["Telefe", "El Trece Internacional Latin America=El Trece", "TyC Sports", "24/7 Canal de Noticias=24/7 Noticias", "Canal 26", "TN Todo Noticias=TN"]],
-  ["Mundo | Espanha", "es", ["La 1", "24 Horas", "TVE Internacional Europe=TVE Internacional", "Telemadrid", "Trece", "Real Madrid TV"]],
-  ["Mundo | México", "mx", ["Las Estrellas Latin America=Las Estrellas", "Azteca Internacional", "Imagen TV", "ADN 40", "Canal Once", "TeleFormula"]],
-  ["Mundo | Itália", "it", ["Rai Italia North Americas=Rai Italia", "Rai 1", "Rai 2", "Rai News 24", "Canale 5", "LA7", "Rete 4", "Sportitalia"]],
-  ["Mundo | França", "fr", ["TF1", "France 2", "M6", "France 24 French=France 24", "France 24 English", "BFM TV", "Franceinfo", "L'Equipe"]],
-  ["Mundo | Alemanha", "de", ["Das Erste", "ZDF", "RTL", "ProSieben", "n-tv", "WELT", "tagesschau24", "DW English", "Sport1"]],
-  ["Mundo | Inglaterra", "uk", ["BBC One London HD=BBC One", "BBC Two", "Channel 4", "BBC News UK HD=BBC News", "GB News", "CNBC UK", "MUTV"]],
-  ["Mundo | Japão", "jp", ["NHK World-Japan", "NHK World Premium", "Weathernews"]]
+  [
+   "Brasil | Abertos",
+   "br",
+   [
+    "TV Globo Sao Paulo=Globo SP",
+    "SBT Nacional=SBT",
+    "Record",
+    "Band",
+    "TV Cultura",
+    "TV Brasil",
+    "Rede Minas"
+   ]
+  ],
+  [
+   "Brasil | Notícias",
+   "br",
+   [
+    "Record News",
+    "BandNews",
+    "SBT News",
+    "CNN Brasil",
+    "GloboNews",
+    "Jovem Pan News"
+   ]
+  ],
+  [
+   "Brasil | Esportes",
+   "br",
+   [
+    "ESPN=ESPN Brasil",
+    "ESPN 2=ESPN 2 Brasil",
+    "ESPN 3=ESPN 3 Brasil",
+    "ESPN 4=ESPN 4 Brasil",
+    "Band Sports=BandSports",
+    "SporTV",
+    "SporTV 2",
+    "SporTV 3",
+    "Premiere",
+    "Combate",
+    "ge Fast",
+    "Red Bull TV BR=Red Bull TV",
+    "TNT Latin America Brazil=TNT Brasil"
+   ]
+  ],
+  [
+   "Brasil | Filmes e Séries",
+   "br",
+   [
+    "HBO",
+    "HBO 2",
+    "HBO Family",
+    "HBO Pop",
+    "HBO Signature",
+    "HBO+",
+    "HBO Mundi",
+    "Cinemax",
+    "Telecine Premium",
+    "Telecine Action",
+    "TNT Series Latin America Brazil=TNT Séries",
+    "TNT Novelas Brazil=TNT Novelas",
+    "Warner Channel Brazil=Warner Channel",
+    "Space Brazil=Space",
+    "TCM Latin America Brazil=TCM",
+    "AXN",
+    "Sony Channel",
+    "A&E Latin America Brazil=A&E",
+    "Comedy Central Brasil=Comedy Central",
+    "GNT",
+    "Globoplay Novelas"
+   ]
+  ],
+  [
+   "Brasil | Documentários",
+   "br",
+   [
+    "Discovery Channel Latin America Brazil=Discovery Channel",
+    "Discovery World Brazil=Discovery World",
+    "Discovery Science Latin America Brazil=Discovery Science",
+    "Discovery Turbo Latin America Brazil=Discovery Turbo",
+    "History",
+    "Animal Planet",
+    "Investigation Discovery",
+    "TLC Latin America Brazil=TLC",
+    "HGTV Latin America Brazil=HGTV"
+   ]
+  ],
+  [
+   "Brasil | Infantil",
+   "br",
+   [
+    "Cartoon Network Latin America Brazil=Cartoon Network",
+    "Cartoonito Latin America Brazil=Cartoonito",
+    "Discovery Kids Latin America Brazil=Discovery Kids",
+    "Nickelodeon",
+    "Gloob",
+    "TV Ra Tim Bum=TV Rá-Tim-Bum",
+    "Tooncast Brazil=Tooncast"
+   ]
+  ],
+  [
+   "USA | Local Orlando",
+   "us",
+   [
+    "ABC 9 Orlando FL (WFTV)=ABC 9 WFTV",
+    "CBS 6 Orlando FL (WKMG)=CBS 6 WKMG",
+    "FOX 35 Orlando FL (WOFL)=FOX 35 WOFL",
+    "NBC 2 Orlando FL (WESH)=NBC 2 WESH",
+    "Telemundo Noticias Florida=Telemundo Florida",
+    "CBS News Miami",
+    "FOX 13 Tampa Bay FL (WTVT)=FOX 13 Tampa"
+   ]
+  ],
+  [
+   "USA | Local New York",
+   "us",
+   [
+    "ABC 7 New York (WABC)=ABC 7 WABC",
+    "CBS 2 New York (WCBS)=CBS 2 WCBS",
+    "WNYW-DT1=FOX 5 WNYW",
+    "WNBC-DT1=NBC 4 WNBC",
+    "PBS National East=PBS"
+   ]
+  ],
+  [
+   "USA | News",
+   "us",
+   [
+    "CNN",
+    "CNN Headlines",
+    "Fox News Channel=Fox News",
+    "MS NOW",
+    "ABC News Live",
+    "CBS News 24/7",
+    "NBC News NOW",
+    "LiveNOW from FOX",
+    "Bloomberg TV US=Bloomberg TV",
+    "Newsmax TV=Newsmax",
+    "CNN International North America=CNN International",
+    "Fox Weather=FOX Weather",
+    "The Weather Channel",
+    "AccuWeather NOW"
+   ]
+  ],
+  [
+   "USA | Sports",
+   "us",
+   [
+    "ESPN",
+    "ESPN 2",
+    "Fox Sports 1=FS1",
+    "NFL Channel",
+    "NBA TV",
+    "MLB",
+    "FOX Sports",
+    "CBS Sports HQ",
+    "CBS Sports Golazo Network=CBS Sports Golazo",
+    "NBC Sports NOW",
+    "beIN Sports USA",
+    "Tennis Channel",
+    "Golf Channel",
+    "GolfPass",
+    "Fubo Sports Network=Fubo Sports",
+    "ESPN8 The Ocho",
+    "Yahoo! Sports Network=Yahoo Sports",
+    "SportsGrid",
+    "Women's Sports Network",
+    "NASCAR Channel",
+    "PGA Tour",
+    "UFC",
+    "MotoGP Channel",
+    "Red Bull TV US=Red Bull TV",
+    "Stadium",
+    "TUDN",
+    "Rally TV",
+    "Outside TV"
+   ]
+  ],
+  [
+   "USA | Entertainment",
+   "us",
+   [
+    "TNT East=TNT",
+    "TBS East=TBS",
+    "USA Network",
+    "FX",
+    "AMC",
+    "Reelz",
+    "TMZ",
+    "Entertainment Tonight",
+    "ION",
+    "ION Mystery",
+    "Court TV",
+    "Comet",
+    "Charge!",
+    "Laff",
+    "Retro TV",
+    "Game Show Network East=Game Show Network",
+    "Buzzr",
+    "Johnny Carson TV",
+    "SNL Vault",
+    "Conan O'Brien TV",
+    "Kevin Hart's LOL! Network",
+    "Comedy Dynamics",
+    "NBC Comedy Vault"
+   ]
+  ],
+  [
+   "USA | Séries e Reality",
+   "us",
+   [
+    "The Conners",
+    "House",
+    "Heartland",
+    "Murder She Wrote",
+    "Baywatch",
+    "Survivor",
+    "America's Got Talent",
+    "American Ninja Warrior",
+    "Fear Factor",
+    "Deal or No Deal",
+    "Kitchen Nightmares",
+    "Top Chef Vault",
+    "Real Housewives Vault",
+    "Bravo Vault",
+    "Pawn Stars",
+    "Storage Wars LA",
+    "Forged In Fire",
+    "Swamp People",
+    "Ice Road Truckers",
+    "Dateline 24/7",
+    "Hot Ones"
+   ]
+  ],
+  [
+   "USA | Movies",
+   "us",
+   [
+    "TCM East=TCM",
+    "Hallmark Movies & More",
+    "Lifetime Movies Love & Drama=Lifetime Movies",
+    "Miramax Channel",
+    "Sony Movies",
+    "Shout! Movies",
+    "Gravitas Movies",
+    "Tribeca Channel",
+    "Hi-YAH!",
+    "Universal Action",
+    "MovieSphere by Lionsgate"
+   ]
+  ],
+  [
+   "USA | Documentary e Kids",
+   "us",
+   [
+    "Discovery Family",
+    "PBS Nature",
+    "Modern Marvels Presented by History=Modern Marvels",
+    "Xtreme Outdoor Presented by HISTORY=Xtreme Outdoor",
+    "PBS Kids",
+    "Cartoon Network East=Cartoon Network",
+    "Disney Channel"
+   ]
+  ],
+  [
+   "Mundo | Argentina",
+   "ar",
+   [
+    "Telefe",
+    "El Trece Internacional Latin America=El Trece",
+    "TyC Sports",
+    "24/7 Canal de Noticias=24/7 Noticias",
+    "Canal 26",
+    "TN Todo Noticias=TN"
+   ]
+  ],
+  [
+   "Mundo | Espanha",
+   "es",
+   [
+    "La 1",
+    "24 Horas",
+    "TVE Internacional Europe=TVE Internacional",
+    "Telemadrid",
+    "Trece",
+    "Real Madrid TV"
+   ]
+  ],
+  [
+   "Mundo | México",
+   "mx",
+   [
+    "Las Estrellas Latin America=Las Estrellas",
+    "Azteca Internacional",
+    "Imagen TV",
+    "ADN 40",
+    "Canal Once",
+    "TeleFormula"
+   ]
+  ],
+  [
+   "Mundo | Itália",
+   "it",
+   [
+    "Rai Italia North Americas=Rai Italia",
+    "Rai 1",
+    "Rai 2",
+    "Rai News 24",
+    "Canale 5",
+    "LA7",
+    "Rete 4",
+    "Sportitalia"
+   ]
+  ],
+  [
+   "Mundo | França",
+   "fr",
+   [
+    "TF1",
+    "France 2",
+    "M6",
+    "France 24 French=France 24",
+    "France 24 English",
+    "BFM TV",
+    "Franceinfo",
+    "L'Equipe"
+   ]
+  ],
+  [
+   "Mundo | Alemanha",
+   "de",
+   [
+    "Das Erste",
+    "ZDF",
+    "RTL",
+    "ProSieben",
+    "n-tv",
+    "WELT",
+    "tagesschau24",
+    "DW English",
+    "Sport1"
+   ]
+  ],
+  [
+   "Mundo | Inglaterra",
+   "uk",
+   [
+    "BBC One London HD=BBC One",
+    "BBC Two",
+    "Channel 4",
+    "BBC News UK HD=BBC News",
+    "GB News",
+    "CNBC UK",
+    "MUTV"
+   ]
+  ],
+  [
+   "Mundo | Japão",
+   "jp",
+   [
+    "NHK World-Japan",
+    "NHK World Premium",
+    "Weathernews"
+   ]
+  ]
  ],
- "iptvorg_fallback": ["jp"],
- "skip_geoblocked_groups": ["Mundo"],
+ "iptvorg_fallback": [
+  "jp"
+ ],
+ "skip_geoblocked_groups": [
+  "Mundo"
+ ],
  "pluto": [
-  ["Pluto BR | Filmes", "br", ["Pluto TV Cine Sucessos", "Pluto TV Filmes Ação", "Pluto TV Cine Comédia", "Pluto TV Cine Drama", "Pluto TV Cine Romance", "Pluto TV Cine Terror", "Pluto TV Cine Crime", "Pluto TV Filmes Nacionais", "Pluto TV Cine Família", "Pluto TV Cine Trapalhões", "Pluto TV Cine Clássicos"]],
-  ["Pluto BR | Séries e Novelas", "br", ["Pluto TV Novelas", "NCIS", "The Walking Dead by AMC", "Todo Mundo Odeia o Chris", "MasterChef Brasil Profissionais", "Pluto TV Séries Criminais"]],
-  ["Pluto BR | Esportes", "br", ["Pluto TV Esportes", "UFC", "FIFA+"]],
-  ["Pluto BR | Infantil", "br", ["Turma da Mônica", "Cocoricó", "Bob Esponja Calça Quadrada", "PAW Patrol Patrulha Canina"]],
-  ["Pluto USA | Movies", "us", ["Pluto TV Trending Now", "Pluto TV Recent Releases", "Pluto TV Action", "Pluto TV Comedy", "Pluto TV Drama", "Pluto TV Thrillers", "Pluto TV Horror", "Paramount Movie Channel", "MovieSphere by Lionsgate", "90s Throwback", "80s Rewind", "Pluto TV Westerns", "Kids Movie Club"]],
-  ["Pluto USA | Series", "us", ["CSI", "Criminal Minds", "Law & Order", "Blue Bloods", "The Walking Dead Universe", "Narcos", "Star Trek: The Next Generation", "Cheers", "Frasier", "Gordon Ramsay's Hell's Kitchen", "Survivor", "Top Gear", "Forensic Files", "The Price Is Right", "Family Feud", "Pawn Stars Plus by History", "MythBusters"]],
-  ["Pluto USA | Sports", "us", ["NFL Channel", "The NBA Channel", "UFC", "UEFA Champions League", "PGA TOUR", "FLS: Free Live Sports", "PFL MMA"]],
-  ["Pluto USA | Kids", "us", ["Nick Jr. Pluto TV", "Nickelodeon Pluto TV", "Pokémon", "Peppa Pig"]]
+  [
+   "USA | Local New York",
+   "us",
+   [
+    "CBS News New York",
+    "News 12 New York"
+   ]
+  ],
+  [
+   "Pluto BR | Filmes",
+   "br",
+   [
+    "Pluto TV Cine Sucessos",
+    "Pluto TV Filmes Ação",
+    "Pluto TV Cine Comédia",
+    "Pluto TV Cine Drama",
+    "Pluto TV Cine Romance",
+    "Pluto TV Cine Terror",
+    "Pluto TV Cine Crime",
+    "Pluto TV Filmes Nacionais",
+    "Pluto TV Cine Família",
+    "Pluto TV Cine Trapalhões",
+    "Pluto TV Cine Clássicos"
+   ]
+  ],
+  [
+   "Pluto BR | Séries e Novelas",
+   "br",
+   [
+    "Pluto TV Novelas",
+    "NCIS",
+    "The Walking Dead by AMC",
+    "Todo Mundo Odeia o Chris",
+    "MasterChef Brasil Profissionais",
+    "Pluto TV Séries Criminais"
+   ]
+  ],
+  [
+   "Pluto BR | Esportes",
+   "br",
+   [
+    "Pluto TV Esportes",
+    "UFC",
+    "FIFA+"
+   ]
+  ],
+  [
+   "Pluto BR | Infantil",
+   "br",
+   [
+    "Turma da Mônica",
+    "Cocoricó",
+    "Bob Esponja Calça Quadrada",
+    "PAW Patrol Patrulha Canina"
+   ]
+  ],
+  [
+   "Pluto USA | Movies",
+   "us",
+   [
+    "Pluto TV Trending Now",
+    "Pluto TV Recent Releases",
+    "Pluto TV Action",
+    "Pluto TV Comedy",
+    "Pluto TV Drama",
+    "Pluto TV Thrillers",
+    "Pluto TV Horror",
+    "Paramount Movie Channel",
+    "MovieSphere by Lionsgate",
+    "90s Throwback",
+    "80s Rewind",
+    "Pluto TV Westerns",
+    "Kids Movie Club"
+   ]
+  ],
+  [
+   "Pluto USA | Series",
+   "us",
+   [
+    "CSI",
+    "Criminal Minds",
+    "Law & Order",
+    "Blue Bloods",
+    "The Walking Dead Universe",
+    "Narcos",
+    "Star Trek: The Next Generation",
+    "Cheers",
+    "Frasier",
+    "Gordon Ramsay's Hell's Kitchen",
+    "Survivor",
+    "Top Gear",
+    "Forensic Files",
+    "The Price Is Right",
+    "Family Feud",
+    "Pawn Stars Plus by History",
+    "MythBusters"
+   ]
+  ],
+  [
+   "Pluto USA | Sports",
+   "us",
+   [
+    "NFL Channel",
+    "The NBA Channel",
+    "UFC",
+    "UEFA Champions League",
+    "PGA TOUR",
+    "FLS: Free Live Sports",
+    "PFL MMA"
+   ]
+  ],
+  [
+   "Pluto USA | Kids",
+   "us",
+   [
+    "Nick Jr. Pluto TV",
+    "Nickelodeon Pluto TV",
+    "Pokémon",
+    "Peppa Pig"
+   ]
+  ]
  ]
 }
