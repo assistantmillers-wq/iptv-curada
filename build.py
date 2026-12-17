@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera playlist.m3u a partir do Famelack (streams testados), iptv-org (reserva) e Pluto TV."""
-import json, re, html, urllib.request, datetime
+import json, re, html, urllib.request, urllib.parse, datetime
 
 FL = "https://raw.githubusercontent.com/famelack/famelack-channels/main/tv/countries/{}.json"
 IO = "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/{}.m3u"
@@ -73,9 +73,25 @@ for group, r, names in cfg["pluto"]:
         cid, logo = pcache[r][n]
         out.append(entry(group, n.replace("Pluto TV ", ""), STITCH.format(id=cid, r=r.upper()), logo))
 
+def alive(url):
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status == 200
+    except Exception:
+        return False
+
+for group, items in cfg.get("vod", {}).items():
+    for title, path in items:
+        url = "https://archive.org/download/" + urllib.parse.quote(path)
+        if alive(url):
+            out.append(f'#EXTINF:-1 group-title="{group}",{title}\n{url}')
+        else:
+            report.append(f"vod fora do ar: {title}")
+
 stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
 with open("playlist.m3u", "w", encoding="utf-8") as f:
-    f.write(f'#EXTM3U x-tvg-url="{",".join(EPG)}"\n# atualizado {stamp} | fontes: famelack.com (MIT), iptv-org, Pluto TV\n')
+    f.write(f'#EXTM3U x-tvg-url="{",".join(EPG)}"\n# atualizado {stamp} | fontes: famelack.com (MIT), iptv-org, Pluto TV, Internet Archive (dominio publico)\n')
     f.write("\n".join(out) + "\n")
 with open("relatorio.txt", "w", encoding="utf-8") as f:
     f.write(f"{stamp} | canais: {len(out)}\n" + "\n".join(report) + "\n")
