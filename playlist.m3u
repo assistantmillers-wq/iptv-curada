@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml.gz"
-# atualizado 2026-12-17 | fontes: famelack.com (MIT), iptv-org, Pluto TV, Internet Archive (dominio publico)
+# atualizado 2026-12-18 | fontes: famelack.com (MIT), iptv-org, Pluto TV, Internet Archive (dominio publico)
 #EXTINF:-1 group-title="Brasil | Abertos",Globo SP
-https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
+https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 #EXTINF:-1 group-title="Brasil | Abertos",SBT
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Abertos",Record
@@ -11,7 +11,7 @@ https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Abertos",TV Cultura
 https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 #EXTINF:-1 group-title="Brasil | Abertos",TV Brasil
-https://tvbrasil-stream.ebc.com.br/index.m3u8
+https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 #EXTINF:-1 group-title="Brasil | Abertos",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Notícias",Record News
@@ -20,6 +20,8 @@ https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Notícias",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+#EXTINF:-1 group-title="Brasil | Notícias",CNN Brasil
+https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 #EXTINF:-1 group-title="Brasil | Esportes",ESPN Brasil
 https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Esportes",ESPN 3 Brasil
@@ -77,7 +79,7 @@ https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Documentários",Discovery Turbo
 https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Documentários",History
-https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
+https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
 #EXTINF:-1 group-title="Brasil | Documentários",Animal Planet
 https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Documentários",Investigation Discovery
@@ -163,7 +165,7 @@ https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 group-title="USA | Sports",Yahoo Sports
 https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8
 #EXTINF:-1 group-title="USA | Sports",SportsGrid
-https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
+https://sportsgrid-plex.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="USA | Sports",Women's Sports Network
 https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
 #EXTINF:-1 group-title="USA | Sports",NASCAR Channel
@@ -288,8 +290,6 @@ https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8
 https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 group-title="USA | Movies",MovieSphere by Lionsgate
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="USA | Documentary e Kids",Discovery Family
-https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
 #EXTINF:-1 group-title="USA | Documentary e Kids",PBS Nature
 https://amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="USA | Documentary e Kids",Modern Marvels

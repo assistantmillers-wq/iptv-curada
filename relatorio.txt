@@ -1,5 +1,4 @@
-2026-12-17 | canais: 294
-ausente: Brasil | Notícias / CNN Brasil
+2026-12-18 | canais: 258
 ausente: Brasil | Notícias / GloboNews
 ausente: Brasil | Notícias / Jovem Pan News
 ausente: Brasil | Esportes / ESPN 2
@@ -27,6 +26,7 @@ ausente: USA | Sports / Golf Channel
 ausente: USA | Entertainment / USA Network
 ausente: USA | Entertainment / FX
 ausente: USA | Entertainment / AMC
+ausente: USA | Documentary e Kids / Discovery Family
 ausente: USA | Documentary e Kids / Disney Channel
 ausente: Mundo | Argentina / TN Todo Noticias
 geo ignorado: Mundo | Espanha / La 1
