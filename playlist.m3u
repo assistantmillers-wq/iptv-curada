@@ -1,13 +1,11 @@
 #EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml.gz"
-# atualizado 2026-12-18 | fontes: famelack.com (MIT), iptv-org, Pluto TV, Internet Archive (dominio publico)
+# atualizado 2027-01-01 | fontes: famelack.com (MIT), iptv-org, Pluto TV, Internet Archive (dominio publico)
 #EXTINF:-1 group-title="Brasil | Abertos",Globo SP
 https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 #EXTINF:-1 group-title="Brasil | Abertos",SBT
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Abertos",Record
-https://streaming.sattvgo.com.br/RECORD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Abertos",Band
-https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
+https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 group-title="Brasil | Abertos",TV Cultura
 https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 #EXTINF:-1 group-title="Brasil | Abertos",TV Brasil
@@ -16,90 +14,36 @@ https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Notícias",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-#EXTINF:-1 group-title="Brasil | Notícias",BandNews
-https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Notícias",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 group-title="Brasil | Notícias",CNN Brasil
 https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
-#EXTINF:-1 group-title="Brasil | Esportes",ESPN Brasil
-https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Esportes",ESPN 3 Brasil
-https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Esportes",ESPN 4 Brasil
-https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Esportes",BandSports
-https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Esportes",ge Fast
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Esportes",Red Bull TV
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Esportes",TNT Brasil [geo]
-https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO
-https://streaming.sattvgo.com.br/HBO/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO 2
-https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO Family
-https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO Pop
-https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO Signature
-https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO+
-https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",HBO Mundi
-https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",Cinemax
-https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",TNT Séries
-https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",TNT Novelas
-https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",Warner Channel
-https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",Space
-https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Filmes e Séries",TCM
-https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",AXN
-https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
+https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Filmes e Séries",Sony Channel
-https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Filmes e Séries",A&E
-https://streaming.sattvgo.com.br/AE_HD/playlist.m3u8
+https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 group-title="Brasil | Filmes e Séries",Comedy Central
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Documentários",Discovery Channel
-https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Documentários",Discovery World [geo]
-https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Documentários",Discovery Science
-https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
+https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8
 #EXTINF:-1 group-title="Brasil | Documentários",Discovery Turbo
-https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
+https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8
 #EXTINF:-1 group-title="Brasil | Documentários",History
 https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
-#EXTINF:-1 group-title="Brasil | Documentários",Animal Planet
-https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Documentários",Investigation Discovery
-https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Documentários",TLC
-https://streaming.sattvgo.com.br/TLC_HD/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Documentários",HGTV
-https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Infantil",Cartoon Network [geo]
-https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8
+https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Infantil",Cartoonito
-https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
+https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Infantil",Discovery Kids [geo]
-https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
+https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Infantil",Nickelodeon
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
-#EXTINF:-1 group-title="Brasil | Infantil",TV Rá-Tim-Bum
-https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8
 #EXTINF:-1 group-title="Brasil | Infantil",Tooncast
-https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8
+https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8
 #EXTINF:-1 group-title="USA | Local Orlando",ABC 9 WFTV
 https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wftvbreakingnews-vizious/playlist.m3u8
 #EXTINF:-1 group-title="USA | Local Orlando",FOX 35 WOFL
@@ -146,8 +90,6 @@ https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
 https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="USA | Sports",MLB
 https://pb-2y9ox4r1fy550.akamaized.net/playlist.m3u8
-#EXTINF:-1 group-title="USA | Sports",FOX Sports
-https://amg02855-foxsports-amg02855c1-xumo-us-1755.playouts.now.amagi.tv/Fox-Sports-AmazonNews/playlist.m3u8
 #EXTINF:-1 group-title="USA | Sports",CBS Sports HQ
 https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
 #EXTINF:-1 group-title="USA | Sports",CBS Sports Golazo
@@ -206,8 +148,6 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
 #EXTINF:-1 group-title="USA | Entertainment",Charge!
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
-#EXTINF:-1 group-title="USA | Entertainment",Laff
-https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 #EXTINF:-1 group-title="USA | Entertainment",Retro TV
 https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8
 #EXTINF:-1 group-title="USA | Entertainment",Game Show Network
@@ -299,11 +239,7 @@ https://dxagbr7yc4m1d.cloudfront.net/v1/aenetworks_skills_thrills_1/samsungheade
 #EXTINF:-1 group-title="USA | Documentary e Kids",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 #EXTINF:-1 group-title="USA | Documentary e Kids",Cartoon Network
-https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
-#EXTINF:-1 group-title="Mundo | Argentina",Telefe
-https://cdnbarinas.tvzamora.com/telefe/index.m3u8
-#EXTINF:-1 group-title="Mundo | Argentina",El Trece
-https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
+https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 group-title="Mundo | Argentina",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 group-title="Mundo | Argentina",24/7 Noticias
@@ -340,6 +276,8 @@ https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
 #EXTINF:-1 group-title="Mundo | Itália",Rete 4
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mundo | Itália",Sportitalia
+https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
 #EXTINF:-1 group-title="Mundo | França",TF1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Mundo | França",France 2
@@ -347,7 +285,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u
 #EXTINF:-1 group-title="Mundo | França",M6
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Mundo | França",France 24
-https://freem3u.xyz/api/live/play.m3u8?vid=10007
+https://dash4.antik.sk/live/test_france24_france/playlist.m3u8
 #EXTINF:-1 group-title="Mundo | França",France 24 English
 https://amg00106-amg00106c1-samsung-nz-4151.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Mundo | França",BFM TV
@@ -370,8 +308,6 @@ https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
 #EXTINF:-1 group-title="Mundo | Alemanha",Sport1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Mundo | Inglaterra",Channel 4
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Mundo | Inglaterra",BBC News
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Mundo | Inglaterra",MUTV
